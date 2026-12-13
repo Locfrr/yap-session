@@ -24,9 +24,9 @@ nav ul a:hover,nav ul a.on{color:var(--ink)}
 .show p{color:var(--soft);margin:0 0 16px}
 .show .art{aspect-ratio:4/5;background:var(--deep) center/cover no-repeat}
 .eps{background:var(--bg2)}
-.ep{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
+.ep{display:grid;grid-template-columns:280px 1fr;gap:44px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
 .ep:first-of-type{border-top:0}
-.ep .cover{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;box-shadow:0 10px 30px rgba(29,36,51,.25)}
+.ep .cover{width:100%;aspect-ratio:1;object-fit:cover;display:block;box-shadow:0 10px 30px rgba(29,36,51,.25)}
 .ep .num{font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--soft)}
 .ep h3{font-weight:500;font-size:34px;line-height:1.1;margin:6px 0 6px;color:var(--deep)}
 .ep .films{font-size:15px;letter-spacing:1px;color:var(--soft);margin-bottom:10px}
