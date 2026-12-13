@@ -77,3 +77,18 @@ footer small{display:block;margin-top:6px;font-size:12px;opacity:.75}
 .playing .thumb:hover .play:before{border-right-color:#000}
 .about{text-align:center;margin:0 auto}.about p{margin:0 auto 18px;max-width:640px;font-size:18px}.about h1{margin-bottom:30px}.about .btns{justify-content:center}
 .row p{font-style:italic;font-size:18px}
+/* centered layout */
+.hero{grid-template-columns:1fr;text-align:center;justify-items:center;min-height:auto;padding:80px 6vw 70px}
+.hero p{margin:0 auto}.hero .btns,.btns{justify-content:center}
+.hero:before{background:repeating-conic-gradient(from 0deg at 50% 30%,rgba(255,255,255,.03) 0 1deg,transparent 1deg 6deg)}
+.collage{grid-template-columns:repeat(4,1fr);max-width:760px;width:100%;transform:none;margin-top:10px}
+.show{grid-template-columns:1fr;text-align:center;justify-items:center}
+.show p{max-width:640px;margin-left:auto;margin-right:auto}
+.show .posters{max-width:640px;width:100%;grid-template-columns:repeat(9,1fr);gap:6px}
+h2,.listen h1{text-align:center}
+.eps .wrap{text-align:center}
+.row{text-align:center}
+.more{display:block;text-align:center}
+.feat{grid-template-columns:1fr;justify-items:center;text-align:center}.feat .thumb.big{max-width:420px}
+.tabs{justify-content:center;gap:24px}
+@media(max-width:800px){.show .posters{grid-template-columns:repeat(3,1fr)}}
