@@ -75,3 +75,4 @@ footer small{display:block;margin-top:6px;font-size:12px;opacity:.75}
 .more{display:inline-block;margin-top:24px;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px;text-decoration:none}
 @media(max-width:800px){.row{grid-template-columns:1fr 110px;gap:16px}.row h3{font-size:19px}.row p{font-size:15px}.feat{grid-template-columns:1fr}.play{width:38px;height:38px;margin:-19px 0 0 -19px}.play:before{left:14px;top:9px;border-left-width:12px;border-top-width:8px;border-bottom-width:8px}}
 .playing .thumb:hover .play:before{border-right-color:#000}
+.about{text-align:center;margin:0 auto}.about p{margin:0 auto 18px;max-width:640px;font-size:18px}.about h1{margin-bottom:30px}.about .btns{justify-content:center}
