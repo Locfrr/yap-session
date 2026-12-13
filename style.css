@@ -13,7 +13,7 @@ nav ul a:hover,nav ul a.on{color:var(--ink)}
 .hero .small{font-size:14px;letter-spacing:6px;text-transform:uppercase;color:var(--soft)}
 .hero h1{font-weight:500;font-size:clamp(52px,8vw,108px);line-height:.95;margin:10px 0 18px;letter-spacing:-1px;color:var(--deep)}
 .hero p{font-size:20px;color:var(--soft);margin:0;max-width:420px}
-.hero .art{background:var(--deep) center/cover no-repeat}
+.hero .art{background:var(--deep)}.collage{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px}.collage img{width:100%;height:100%;object-fit:cover;display:block}
 .btns{display:flex;gap:14px;margin-top:30px}
 .btn{display:inline-block;padding:12px 30px;border:1px solid var(--deep);text-decoration:none;letter-spacing:3px;text-transform:uppercase;font-size:13px;font-weight:400}
 .btn.fill,.btn:hover{background:var(--deep);color:#f4f5f8}
@@ -26,7 +26,7 @@ nav ul a:hover,nav ul a.on{color:var(--ink)}
 .eps{background:var(--bg2)}
 .ep{display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:center;padding:40px 0;border-top:1px solid var(--line)}
 .ep:first-of-type{border-top:0}
-.ep .cover{aspect-ratio:4/5;background:var(--deep) center/cover no-repeat}
+.ep .cover{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;box-shadow:0 10px 30px rgba(29,36,51,.25)}
 .ep .num{font-size:13px;letter-spacing:5px;text-transform:uppercase;color:var(--soft)}
 .ep h3{font-weight:500;font-size:34px;line-height:1.1;margin:6px 0 6px;color:var(--deep)}
 .ep .films{font-size:15px;letter-spacing:1px;color:var(--soft);margin-bottom:10px}
@@ -40,4 +40,5 @@ audio{width:100%;margin-top:18px}
 .credits .roles{color:var(--soft);line-height:2}
 footer{text-align:center;color:var(--soft);font-size:13px;letter-spacing:1px;padding:34px 6vw;background:#f4f5f8}
 footer small{display:block;margin-top:6px;font-size:12px;opacity:.8}
-@media(max-width:800px){.show .art{aspect-ratio:auto;height:360px}.hero .art{min-height:40vh}.hero,.show{grid-template-columns:1fr}.hero .art{min-height:46vh}.ep{grid-template-columns:1fr}.ep .cover{max-width:280px}nav ul{gap:16px}}
+@media(max-width:800px){.hero .art{min-height:40vh}.hero,.show{grid-template-columns:1fr}.hero .art{min-height:46vh}.ep{grid-template-columns:1fr}.ep .cover{max-width:280px}nav ul{gap:16px}}
+.posters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.posters img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;box-shadow:0 6px 18px rgba(29,36,51,.2)}
