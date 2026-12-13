@@ -87,3 +87,18 @@ footer small{display:block;margin-top:6px;font-size:12px;opacity:.75}
 .show .posters{max-width:640px;width:100%;grid-template-columns:repeat(9,1fr);gap:6px}
 h2,.listen h1{text-align:center}
 @media(max-width:800px){.show .posters{grid-template-columns:repeat(3,1fr)}}
+.row h3 a{text-decoration:none}.row h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.epage{max-width:720px;text-align:center}
+.epage .back{display:block;text-align:left;font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;text-decoration:none;color:var(--soft);margin-bottom:24px}
+.ecover{width:min(340px,80%);aspect-ratio:1;object-fit:cover;border:3px solid #fff;box-shadow:6px 6px 0 rgba(255,255,255,.12);margin-bottom:26px}
+.epage .num{font-size:13px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--soft)}
+.epage h1{font:400 clamp(40px,6vw,60px)/1.05 var(--head);margin:8px 0 10px}
+.epage .cap{font-style:italic;font-size:20px;max-width:560px;margin:0 auto}
+.epage audio{margin:28px 0 18px}
+.epage .desc{color:var(--soft);margin:0 auto 34px;max-width:560px}
+.efilms{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.efilms figure{margin:0;width:130px}
+.efilms img{width:100%;aspect-ratio:2/3;object-fit:cover;border:2px solid #fff}
+.efilms figcaption{font-size:14px;margin-top:6px;line-height:1.3}.efilms small{color:var(--soft);font-size:12px}
+.pager{display:flex;justify-content:space-between;margin-top:46px;padding-top:20px;border-top:1px solid var(--line)}
+.pager a{text-decoration:none;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:13px}
