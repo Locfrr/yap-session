@@ -40,5 +40,5 @@ audio{width:100%;margin-top:18px}
 .credits .roles{color:var(--soft);line-height:2}
 footer{text-align:center;color:var(--soft);font-size:13px;letter-spacing:1px;padding:34px 6vw;background:#f4f5f8}
 footer small{display:block;margin-top:6px;font-size:12px;opacity:.8}
-@media(max-width:800px){.hero .art{min-height:40vh}.hero,.show{grid-template-columns:1fr}.hero .art{min-height:46vh}.ep{grid-template-columns:1fr}.ep .cover{max-width:280px}nav ul{gap:16px}}
+@media(max-width:800px){.collage{grid-template-columns:repeat(4,1fr)}.hero .art{min-height:0}.hero,.show{grid-template-columns:1fr}.hero .art{min-height:46vh}.ep{grid-template-columns:1fr}.ep .cover{max-width:280px}nav ul{gap:16px}}
 .posters{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.posters img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;box-shadow:0 6px 18px rgba(29,36,51,.2)}
