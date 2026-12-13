@@ -86,9 +86,4 @@ footer small{display:block;margin-top:6px;font-size:12px;opacity:.75}
 .show p{max-width:640px;margin-left:auto;margin-right:auto}
 .show .posters{max-width:640px;width:100%;grid-template-columns:repeat(9,1fr);gap:6px}
 h2,.listen h1{text-align:center}
-.eps .wrap{text-align:center}
-.row{text-align:center}
-.more{display:block;text-align:center}
-.feat{grid-template-columns:1fr;justify-items:center;text-align:center}.feat .thumb.big{max-width:420px}
-.tabs{justify-content:center;gap:24px}
 @media(max-width:800px){.show .posters{grid-template-columns:repeat(3,1fr)}}
